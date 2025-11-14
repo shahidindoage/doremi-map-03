@@ -98,7 +98,7 @@ export default function AdminLoginPage() {
             marginBottom: '25px',
           }}
         >
-          Admin access panel for managing <strong>Grand Music Night 2025</strong>
+          Admin access panel for managing <strong>WONDERS GALA NIGHT</strong>
         </p>
 
         <form

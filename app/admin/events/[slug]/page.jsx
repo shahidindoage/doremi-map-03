@@ -72,7 +72,7 @@ export default function AdminDashboardPage() {
 
       {/* ✅ Event Overview */}
       <div style={styles.eventBox}>
-        <h2 style={styles.eventTitle}>{data.title}</h2>
+        <h2 style={styles.eventTitle}>WONDERS GALA NIGHT</h2>
         <p style={styles.eventInfo}>Total Tables: {data.tables.length}</p>
       </div>
 
